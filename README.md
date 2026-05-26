@@ -29,15 +29,10 @@ This is a Retrieval-Augmented Generation (RAG) application that allows users to 
    ```
 
 4. **Usage**:
-   - Enter your **OpenAI API Key** in the sidebar.
+   - Enter your **Gemini API Key** in the sidebar.
    - Upload a PDF file.
    - Type your question in the text input box and press Enter.
 
-## Deployment
-
-To deploy this application online:
-1. **Streamlit Cloud**: Connect your GitHub repository to [Streamlit Cloud](https://share.streamlit.io/). It will automatically detect the `requirements.txt` and deploy the app.
-2. **Hugging Face Spaces**: You can also host this on Hugging Face Spaces by choosing the Streamlit SDK.
 
 ## Technologies Used
 - **Streamlit**: Web Interface
